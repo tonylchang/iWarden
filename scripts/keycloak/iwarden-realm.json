@@ -1,0 +1,50 @@
+{
+  "realm": "iwarden",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "accessTokenLifespan": 300,
+  "ssoSessionIdleTimeout": 1800,
+  "clients": [
+    {
+      "clientId": "vaultwarden",
+      "name": "Vaultwarden SSO",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "iwarden-sso-secret",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": false,
+      "redirectUris": [
+        "http://127.0.0.1:8889/identity/connect/oidc-signin",
+        "http://192.168.64.1:8888/identity/connect/oidc-signin",
+        "http://localhost:8888/identity/connect/oidc-signin",
+        "https://localhost:8443/identity/connect/oidc-signin"
+      ],
+      "webOrigins": ["+"],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "+"
+      },
+      "defaultClientScopes": ["openid", "email", "profile", "offline_access"]
+    }
+  ],
+  "users": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "username": "sso-user",
+      "email": "sso-user@iwarden.test",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "SSO",
+      "lastName": "User",
+      "credentials": [
+        { "type": "password", "value": "fixture master password 2026!", "temporary": false }
+      ],
+      "realmRoles": ["offline_access"]
+    }
+  ]
+}

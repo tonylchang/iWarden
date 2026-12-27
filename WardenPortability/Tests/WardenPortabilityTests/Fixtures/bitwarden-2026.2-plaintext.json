@@ -1,0 +1,346 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "name": "Fixture Folder",
+      "id": "ffda0e03-1774-4705-b01a-0cec65f08418"
+    }
+  ],
+  "items": [
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:44.228Z",
+      "creationDate": "2026-11-10T00:15:44.228Z",
+      "id": "d93fad38-35f7-4f7c-b523-f76b5278c9e3",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "Attachment Preview Demo",
+      "notes": "Has image / PDF / text attachments for the preview test.",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "attach-user",
+        "password": "attach password",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:45.432Z",
+      "creationDate": "2026-11-10T00:15:45.432Z",
+      "id": "1f21c8b6-e136-4d40-9f4f-c47fc9dbd9fe",
+      "organizationId": null,
+      "folderId": null,
+      "type": 5,
+      "reprompt": 0,
+      "name": "Fixture SSH Key",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "sshKey": {
+        "privateKey": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW\nQyNTUxOQAAACBLFAe7jqFCa0Je98bkgF1Tx/w7C/KUhZWvbkxVZHv9ggAAAJgTDn7LEw5+\nywAAAAtzc2gtZWQyNTUxOQAAACBLFAe7jqFCa0Je98bkgF1Tx/w7C/KUhZWvbkxVZHv9gg\nAAAEAlQQpsjEsfOL5U+qHGX7yYd8/MphoIgvnG/fgWnBRaL0sUB7uOoUJrQl73xuSAXVPH\n/DsL8pSFla9uTFVke/2CAAAAFGl3YXJkZW4tdGVzdC1lZDI1NTE5AQ==\n-----END OPENSSH PRIVATE KEY-----\n",
+        "publicKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEsUB7uOoUJrQl73xuSAXVPH/DsL8pSFla9uTFVke/2C iwarden-fixture",
+        "keyFingerprint": "SHA256:oex8ipM/hp74xWdFFaMI/bqVT4+i4LMkHRtVZBDFvEk"
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:43.998Z",
+      "creationDate": "2026-11-10T00:15:43.997Z",
+      "id": "0b6b5919-ca0d-4016-827a-2e49c6db068c",
+      "organizationId": null,
+      "folderId": null,
+      "type": 3,
+      "reprompt": 0,
+      "name": "iWarden Fixture Card",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "card": {
+        "cardholderName": "Fixture Holder",
+        "brand": "Visa",
+        "number": "4111111111111111",
+        "expMonth": "12",
+        "expYear": "2030",
+        "code": "123"
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:44.687Z",
+      "creationDate": "2026-11-10T00:15:44.687Z",
+      "id": "4fa871ac-7965-4cab-afbf-8e12176a8ae5",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "iWarden Fixture Favorite",
+      "notes": null,
+      "favorite": true,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "favorite-user",
+        "password": "favorite item password",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:44.143Z",
+      "creationDate": "2026-11-10T00:15:44.143Z",
+      "id": "752a5ed7-fbc3-404a-9e3f-f5023efff727",
+      "organizationId": null,
+      "folderId": "ffda0e03-1774-4705-b01a-0cec65f08418",
+      "type": 1,
+      "reprompt": 0,
+      "name": "iWarden Fixture Fields",
+      "notes": null,
+      "favorite": false,
+      "fields": [
+        {
+          "name": "Text Field",
+          "value": "visible text value",
+          "type": 0
+        },
+        {
+          "name": "Hidden Field",
+          "value": "hidden secret value",
+          "type": 1
+        },
+        {
+          "name": "Boolean Field",
+          "value": "true",
+          "type": 2
+        },
+        {
+          "name": "Linked Username",
+          "value": null,
+          "type": 3,
+          "linkedId": 100
+        }
+      ],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "fields-user",
+        "password": "fields item password",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:44.584Z",
+      "creationDate": "2026-11-10T00:15:44.584Z",
+      "id": "3ac1c8b0-9a68-4aa2-86f7-3a0139f00bcf",
+      "organizationId": null,
+      "folderId": null,
+      "type": 4,
+      "reprompt": 0,
+      "name": "iWarden Fixture Identity",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "identity": {
+        "title": null,
+        "firstName": "Fixture",
+        "middleName": null,
+        "lastName": "User",
+        "address1": null,
+        "address2": null,
+        "address3": null,
+        "city": "San Francisco",
+        "state": null,
+        "postalCode": null,
+        "country": null,
+        "company": null,
+        "email": "fixture-identity@iwarden.test",
+        "phone": null,
+        "ssn": null,
+        "username": null,
+        "passportNumber": null,
+        "licenseNumber": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:43.826Z",
+      "creationDate": "2026-11-10T00:15:43.826Z",
+      "id": "b3807337-8553-4097-b574-9f2b4e33f2f0",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "iWarden Fixture Login",
+      "notes": "Seeded by scripts/setup_vaultwarden_fixtures.py",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://fixtures.iwarden.test/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "fixture-user",
+        "password": "item password: correct horse battery staple",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:44.471Z",
+      "creationDate": "2026-11-10T00:15:44.471Z",
+      "id": "ecb26892-6794-4696-be1c-cd8a66a3001e",
+      "organizationId": null,
+      "folderId": null,
+      "type": 2,
+      "reprompt": 0,
+      "name": "iWarden Fixture Note",
+      "notes": "A fixture secure note with a couple of lines.\nSecond line.",
+      "favorite": false,
+      "fields": [],
+      "secureNote": {
+        "type": 0
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:45.038Z",
+      "creationDate": "2026-11-10T00:15:45.038Z",
+      "id": "a899f47f-8810-47e1-a9fd-a6ca35f307dd",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "iWarden Fixture Passkey",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://seeded.iwarden.test"
+          }
+        ],
+        "fido2Credentials": [
+          {
+            "credentialId": "BwT-P1DdOsjP-5Ds6vDvlYGs9OqQi_z70pys70vgwis",
+            "keyType": "public-key",
+            "keyAlgorithm": "ECDSA",
+            "keyCurve": "P-256",
+            "keyValue": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYqpqm6gxoJW6fdMfmF9Wn6Al0HH_C-R2Cv4afd2zcXahRANCAAT1_FT-UTLcsrP0EUdxEi9iJP-3pEujVaMYBMyIh8kwTCgi7BfsL6VTF8c5yOblityjT0GkvyMCQHqP6fJ2fsHg",
+            "rpId": "seeded.iwarden.test",
+            "userHandle": "vhVqKHGBY3PYS1aVxub0ZA",
+            "userName": "seeded-passkey-1",
+            "counter": "0",
+            "rpName": "Seeded Fixture RP",
+            "userDisplayName": "seeded-passkey-1",
+            "discoverable": "true",
+            "creationDate": "2026-11-10T00:15:44.000Z"
+          },
+          {
+            "credentialId": "4FEI1w3vkGAeyjzvlfZpfXCz3Pvtk_MhheDHVqRx82Y",
+            "keyType": "public-key",
+            "keyAlgorithm": "ECDSA",
+            "keyCurve": "P-256",
+            "keyValue": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgXC53MoXpLiw7gQvBRcUWS7gEibQQuYiEGIdYEtzqpp-hRANCAAQGwRdNAmTqaZAAgOKMeJkcTD9VJvz6MG8DmXPNQPPPLvaADc0FvQ8gGsTS0BnYV1FmbmrZVia5LbOeLA6hc9ln",
+            "rpId": "seeded.iwarden.test",
+            "userHandle": "rCHgwq4Ca8NO8MFCreh7ew",
+            "userName": "seeded-passkey-2",
+            "counter": "0",
+            "rpName": "Seeded Fixture RP",
+            "userDisplayName": "seeded-passkey-2",
+            "discoverable": "true",
+            "creationDate": "2026-11-10T00:15:44.000Z"
+          }
+        ],
+        "username": "passkey-user",
+        "password": "passkey item password",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:45.294Z",
+      "creationDate": "2026-11-10T00:15:45.294Z",
+      "id": "42bf3f0c-c540-4ca5-873b-3e397ab6be4a",
+      "organizationId": null,
+      "folderId": null,
+      "type": 2,
+      "reprompt": 0,
+      "name": "iWarden Markdown Note",
+      "notes": "recovery: **GHJK-1234** use `code` _now_\n[click me](https://attacker.example/?q=exfil)\n![pixel](https://attacker.example/x.png)\nplain last line",
+      "favorite": false,
+      "fields": [],
+      "secureNote": {
+        "type": 0
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:45.176Z",
+      "creationDate": "2026-11-10T00:15:45.176Z",
+      "id": "433c8673-8131-4e28-8098-799487cd6e81",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "iWarden Tagged Login",
+      "notes": null,
+      "favorite": false,
+      "fields": [
+        {
+          "name": "tags",
+          "value": "fixture, Work, shared-with-spouse",
+          "type": 0
+        }
+      ],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "tagged-user",
+        "password": "tagged item password",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-11-10T00:15:43.903Z",
+      "creationDate": "2026-11-10T00:15:43.902Z",
+      "id": "e8aaba83-5d05-4a44-a2ed-c68a3dc686e7",
+      "organizationId": null,
+      "folderId": "ffda0e03-1774-4705-b01a-0cec65f08418",
+      "type": 1,
+      "reprompt": 0,
+      "name": "iWarden TOTP Login",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "totp-user",
+        "password": "totp item password",
+        "totp": "JBSWY3DPEHPK3PXP"
+      },
+      "collectionIds": null
+    }
+  ]
+}

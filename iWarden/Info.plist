@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ASCredentialProviderExtensionCapabilities</key>
+	<dict>
+		<key>ProvidesPasskeys</key>
+		<true/>
+	</dict>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>ASCredentialExchangeActivity</string>
+		<string>ASCredentialExchangeActivityType</string>
+	</array>
+	<!-- Base Info.plist merged under the generated INFOPLIST_KEY_* settings
+	     (GENERATE_INFOPLIST_FILE=YES). Holds only keys that can't be expressed
+	     as scalar build settings. The "iwarden" scheme backs the Favorites
+	     widget's deep links (iwarden://item/<id>); it carries no secrets. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>net.1x0.iWarden</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>iwarden</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>net.1x0.iWarden.verification-code-setup</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>otpauth</string>
+				<string>apple-otpauth</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

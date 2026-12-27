@@ -1,0 +1,21 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.52549,0.46275,0.94902,1.00000",
+      "srgb:0.35686,0.29412,0.83922,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "key.png",
+          "name": "key"
+        }
+      ]
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

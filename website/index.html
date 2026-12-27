@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iWarden - a native password manager for Bitwarden and Vaultwarden</title>
+<meta name="description" content="iWarden is a fully native password manager for iPhone, iPad, Mac, and Apple Watch. Bring your own Bitwarden or Vaultwarden server; your vault stays end-to-end encrypted.">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  (function () {
+    var t = localStorage.getItem("iwarden-theme");
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<style>
+  :root {
+    --accent: #8A3FD1; --accent-ink: #6F2FAE;
+    --bg: #f5f3f7; --surface: #ffffff; --surface-2: #efeaf2;
+    --ink: #131018; --muted: #625b6d; --faint: #8d84981f; --line: #e2dbe8;
+    --shadow: 0 1px 0 #ffffff inset, 0 22px 44px -30px rgba(35,15,55,.5);
+    --tile-from: #B478F0; --tile-to: #8A3FD1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #B478F0; --accent-ink: #CBA0F6;
+      --bg: #0c0a0e; --surface: #16121c; --surface-2: #110e16;
+      --ink: #efeaf2; --muted: #9b8fa8; --faint: #8f7fa317; --line: #292233;
+      --shadow: 0 1px 0 #ffffff0d inset, 0 22px 44px -28px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="light"] {
+    --accent: #8A3FD1; --accent-ink: #6F2FAE;
+    --bg: #f5f3f7; --surface: #ffffff; --surface-2: #efeaf2;
+    --ink: #131018; --muted: #625b6d; --faint: #8d84981f; --line: #e2dbe8;
+    --shadow: 0 1px 0 #ffffff inset, 0 22px 44px -30px rgba(35,15,55,.5);
+  }
+  :root[data-theme="dark"] {
+    --accent: #B478F0; --accent-ink: #CBA0F6;
+    --bg: #0c0a0e; --surface: #16121c; --surface-2: #110e16;
+    --ink: #efeaf2; --muted: #9b8fa8; --faint: #8f7fa317; --line: #292233;
+    --shadow: 0 1px 0 #ffffff0d inset, 0 22px 44px -28px rgba(0,0,0,.7);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  .wrap { width: 100%; max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+  /* Top bar */
+  .topbar {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    backdrop-filter: saturate(1.4) blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    height: 60px; }
+  .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); }
+  .tile { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center;
+    background: linear-gradient(150deg, var(--tile-from), var(--tile-to));
+    box-shadow: 0 3px 10px -3px rgba(70,30,110,.6); flex: 0 0 auto; }
+  .tile svg { width: 30px; height: 30px; }
+  .wordmark { font-weight: 680; font-size: 18px; letter-spacing: -.01em; }
+  .controls { display: flex; align-items: center; gap: 10px; }
+  .navlink { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 550; }
+  .navlink:hover { color: var(--ink); }
+  @media (max-width: 620px) { .navlink { display: none; } }
+
+  /* Segmented theme control */
+  .seg { display: inline-flex; padding: 2px; gap: 2px; border-radius: 9px;
+    background: var(--surface-2); border: 1px solid var(--line); }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--muted);
+    font: inherit; font-size: 12.5px; font-weight: 600; padding: 4px 9px; border-radius: 7px;
+    cursor: pointer; line-height: 1.1; }
+  .seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink);
+    box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+
+  /* Sections */
+  main { padding-top: 12px; }
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  .eyebrow { font: 600 12px/1 ui-monospace, "SF Mono", Menlo, monospace;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--accent-ink);
+    margin: 0 0 16px; }
+  h1 { font-size: clamp(2.1rem, 6vw, 3.1rem); line-height: 1.05; letter-spacing: -.03em;
+    font-weight: 720; margin: 0 0 20px; text-wrap: balance; }
+  h1 .u { color: var(--accent); }
+  h2 { font-size: clamp(1.4rem, 3.4vw, 1.9rem); line-height: 1.15; letter-spacing: -.02em;
+    font-weight: 680; margin: 0 0 14px; text-wrap: balance; }
+  .lede { font-size: 1.18rem; color: var(--muted); max-width: 60ch; margin: 0; }
+  p { margin: 0 0 16px; }
+  p:last-child { margin-bottom: 0; }
+  a { color: var(--accent-ink); text-underline-offset: 2px; }
+
+  .intro { padding-top: 64px; }
+  .platforms { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+  .platforms span { font: 600 13px/1 ui-monospace, "SF Mono", Menlo, monospace;
+    color: var(--muted); background: var(--surface-2); border: 1px solid var(--line);
+    padding: 7px 11px; border-radius: 999px; }
+
+  /* "How it works" - a real content block, not a card grid */
+  .prose p { color: var(--ink); }
+  .prose p + p { margin-top: 4px; }
+  .prose .muted { color: var(--muted); }
+
+  /* App Store CTAs */
+  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; }
+  .appstore-soon { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 10px;
+    background: var(--surface-2); border: 1px solid var(--line); color: var(--muted); font-size: 14px; font-weight: 550; }
+  .demo-note { margin-top: 16px; font-size: 14px; color: var(--muted); }
+  .appstore-soon b { color: var(--ink); font-weight: 620; }
+
+  /* Self-hosted client diagram */
+  .diagram { margin-top: 28px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: stretch;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
+  .node { padding: 22px 20px; display: flex; flex-direction: column; gap: 13px; }
+  .node .glyphs { display: flex; gap: 9px; align-items: center; color: var(--muted); }
+  .node .glyphs svg { width: 26px; height: 26px; }
+  .node .glyphs .stroke { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+  .node.server .glyphs { color: var(--accent); }
+  .node .label { font-size: 14.5px; font-weight: 620; color: var(--ink); line-height: 1.3; }
+  .node .label span { display: block; font-weight: 400; font-size: 13px; color: var(--muted); margin-top: 3px; }
+  .link { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+    padding: 0 14px; background: var(--surface-2); border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .link .lock { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: var(--accent);
+    background: var(--surface); border: 1px solid var(--line); }
+  .link .lock svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+  .link .llabel { font: 600 10px/1.2 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .05em;
+    text-transform: uppercase; color: var(--muted); text-align: center; }
+  .dcaption { margin-top: 14px; font-size: 14px; color: var(--muted); max-width: 62ch; }
+  @media (max-width: 560px) {
+    .diagram { grid-template-columns: 1fr; }
+    .link { flex-direction: row; padding: 12px; border-left: 0; border-right: 0;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  }
+
+  /* Features - grouped editorial lists */
+  .groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px 34px; margin-top: 30px; }
+  @media (max-width: 560px) { .groups { grid-template-columns: 1fr; } }
+  .group h3 { font-size: 14px; letter-spacing: .01em; margin: 0 0 12px; padding-bottom: 10px;
+    border-bottom: 1px solid var(--line); color: var(--ink); }
+  .group ul { list-style: none; margin: 0; padding: 0; }
+  .group li { position: relative; padding-left: 20px; margin: 9px 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+  .group li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 6px; height: 6px;
+    border-radius: 2px; background: var(--accent); opacity: .85; }
+  .group li b { color: var(--ink); font-weight: 600; }
+
+  /* Privacy callout */
+  .callout h2 { max-width: 22ch; }
+  .callout .lede { margin-bottom: 22px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+    font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 10px;
+    background: var(--accent); color: #fff; }
+  .btn:hover { filter: brightness(1.05); }
+
+  footer { color: var(--muted); font-size: 13.5px; padding: 40px 0 64px; line-height: 1.7; }
+  footer .fnav { display: flex; gap: 18px; margin-bottom: 14px; }
+  footer .fnav a { color: var(--ink); text-decoration: none; font-weight: 550; }
+  footer .disc { max-width: 70ch; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/">
+        <span class="tile" aria-hidden="true">
+          <svg viewBox="0 0 1024 1024"><g fill="#fff"><circle cx="512" cy="360" r="150"/><rect x="474" y="486" width="76" height="356" rx="38"/><rect x="560" y="700" width="132" height="66" rx="22"/><rect x="560" y="788" width="86" height="66" rx="22"/></g><circle cx="512" cy="360" r="64" fill="#8A3FD1"/></svg>
+        </span>
+        <span class="wordmark">iWarden</span>
+      </a>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Theme">
+          <button type="button" data-theme-set="system" aria-pressed="true">System</button>
+          <button type="button" data-theme-set="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+        </div>
+        <a class="navlink" href="/vault">Web vault</a>
+        <a class="navlink" href="/docs/privacy.html">Privacy</a>
+        <a class="navlink" href="https://github.com/tonylchang/iWarden">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">Password manager · Apple platforms</p>
+      <h1>A password manager that stays <span class="u">yours</span>, end to end.</h1>
+      <p class="lede">Most password managers ask you to trust their cloud with your most sensitive data. iWarden removes that requirement: a fully native Bitwarden® and Vaultwarden client for iPhone, iPad, Mac, and Apple Watch that syncs only with the server you choose, end-to-end encrypted, with keys that never leave your device.</p>
+      <div class="platforms">
+        <span>iOS</span><span>iPadOS</span><span>macOS</span><span>watchOS</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://apps.apple.com/app/id6795001360">Download for Mac on the App&nbsp;Store</a>
+        <span class="appstore-soon"><b>iPhone, iPad &amp; Apple&nbsp;Watch:</b>&nbsp;in App&nbsp;Review</span>
+      </div>
+      <p class="demo-note">No account yet? Choose <b>Try the Demo Vault</b> on the sign-in screen to look around first.</p>
+    </section>
+
+    <section>
+      <p class="eyebrow">How it works</p>
+      <h2>Your keys, your server, no middleman.</h2>
+      <div class="prose">
+        <p>iWarden has no backend of its own. That is by design, not omission. It speaks the standard Bitwarden protocol directly to the server you choose: Bitwarden US or EU, or a self-hosted Vaultwarden instance you run.</p>
+        <p class="muted">Your master password derives your encryption keys on-device, and only encrypted data is ever synced, and only to your server. This architecture mitigates the largest risk a password manager can carry, a provider-side breach, by removing the provider entirely: the developer has no servers to receive your vault and no way to read it.</p>
+      </div>
+      <div class="diagram">
+        <div class="node client">
+          <div class="glyphs" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect class="stroke" x="7" y="2.5" width="10" height="19" rx="2.5"/></svg>
+            <svg viewBox="0 0 24 24"><rect class="stroke" x="3.5" y="5" width="17" height="11" rx="1.6"/><path class="stroke" d="M2 19.5h20"/></svg>
+            <svg viewBox="0 0 24 24"><rect class="stroke" x="8" y="7.5" width="8" height="9" rx="2.5"/><path class="stroke" d="M10 7.5V4.5h4v3M10 16.5v3h4v-3"/></svg>
+          </div>
+          <div class="label">iWarden<span>on your Apple devices</span></div>
+        </div>
+        <div class="link">
+          <span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8l-3 4 3 4M17 8l3 4-3 4M4 12h16"/></svg></span>
+          <span class="llabel">Encrypted sync</span>
+        </div>
+        <div class="node server">
+          <div class="glyphs" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect class="stroke" x="4" y="4.5" width="16" height="6.5" rx="1.5"/><rect class="stroke" x="4" y="13" width="16" height="6.5" rx="1.5"/><circle cx="7.5" cy="7.75" r="1" fill="currentColor"/><circle cx="7.5" cy="16.25" r="1" fill="currentColor"/></svg>
+            <svg viewBox="0 0 24 24"><rect class="stroke" x="5" y="11" width="14" height="9" rx="2"/><path class="stroke" d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          </div>
+          <div class="label">Your server<span>holds only encrypted data</span></div>
+        </div>
+      </div>
+      <p class="dcaption">Keys are derived and held on your device, so the server you choose (Bitwarden's cloud, or a Vaultwarden instance you host) only ever stores data it can't read.</p>
+    </section>
+
+    <section>
+      <p class="eyebrow">What's inside</p>
+      <h2>A complete vault, native to every device.</h2>
+      <div class="groups">
+        <div class="group">
+          <h3>Native to Apple</h3>
+          <ul>
+            <li><b>System AutoFill</b> for apps and sites, including passkeys</li>
+            <li>A real three-column <b>Mac app</b></li>
+            <li>Apple Watch verification codes</li>
+            <li>Home Screen widgets</li>
+            <li>Share extension to save logins anywhere</li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Everything a vault holds</h3>
+          <ul>
+            <li>Logins, cards, identities, notes, <b>SSH keys</b>, and <b>passkeys</b></li>
+            <li>More than one account, with quick switching</li>
+            <li>Password &amp; passphrase generator, TOTP verification codes</li>
+            <li>Attachments, folders, tags, organizations, and Send</li>
+            <li>Import from Bitwarden, 1Password, LastPass, and Apple Passwords, or <b>transfer</b> passwords and passkeys to and from other apps</li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Locked down</h3>
+          <ul>
+            <li>Face ID / Touch ID / Optic ID and PIN unlock, with auto-lock</li>
+            <li>On-screen privacy shield</li>
+            <li><b>Security report</b> with a vault health score - weak and reused passwords flagged on-device, breach checks opt-in</li>
+            <li>Emergency access &amp; key rotation</li>
+            <li>Source code available for noncommercial use</li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Power tools on the Mac</h3>
+          <ul>
+            <li>Built-in <b>ssh-agent</b> - ssh and git sign through the vault, Touch ID per signature</li>
+            <li>The <b>iwarden CLI</b> scripts your vault from the terminal</li>
+            <li><b>Auto-type</b> credentials into what AutoFill can't reach - RDP, VMs, terminals</li>
+            <li>Menu bar quick access - search and copy without opening the app</li>
+            <li>Keyboard shortcuts to copy a username, password, or code</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="callout">
+      <p class="eyebrow">Privacy</p>
+      <h2>Private by architecture, not by policy.</h2>
+      <p class="lede">There's no telemetry to turn off and no account to trust, because there's nothing on the other end. The privacy policy documents exactly what the app does; the source code is available, so you can check every claim.</p>
+      <a class="btn" href="/docs/privacy.html">Read the privacy policy</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="fnav">
+      <a href="/vault">Web vault</a>
+      <a href="/docs/privacy.html">Privacy</a>
+      <a href="https://github.com/tonylchang/iWarden">GitHub</a>
+    </div>
+    <p class="disc">iWarden is an independent application. It is not affiliated with, endorsed by, or sponsored by Bitwarden, Inc. “Bitwarden” is a trademark of Bitwarden, Inc. “Vaultwarden” is a separate open-source project, not affiliated with Bitwarden, Inc.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var KEY = "iwarden-theme";
+      var root = document.documentElement;
+      var btns = Array.prototype.slice.call(document.querySelectorAll("[data-theme-set]"));
+      function apply(t) {
+        if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+        else root.removeAttribute("data-theme");
+        btns.forEach(function (b) {
+          b.setAttribute("aria-pressed", String(b.dataset.themeSet === (t || "system")));
+        });
+      }
+      apply(localStorage.getItem(KEY) || "system");
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          var t = b.dataset.themeSet;
+          localStorage.setItem(KEY, t);
+          apply(t);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

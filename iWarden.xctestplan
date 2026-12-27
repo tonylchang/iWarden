@@ -1,0 +1,33 @@
+{
+  "configurations": [
+    {
+      "id": "8A1B2C3D-0000-4000-8000-000000000001",
+      "name": "Default",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "targetForVariableExpansion": {
+      "containerPath": "container:iWarden.xcodeproj",
+      "identifier": "1A0000000000000000000002",
+      "name": "iWarden"
+    }
+  },
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:iWarden.xcodeproj",
+        "identifier": "1C0000000000000000000000",
+        "name": "iWardenTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:iWarden.xcodeproj",
+        "identifier": "1D0000000000000000000000",
+        "name": "iWardenUITests"
+      }
+    }
+  ],
+  "version": 1
+}

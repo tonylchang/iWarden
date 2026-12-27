@@ -1,0 +1,35 @@
+# Caddy config for the vault.example.com host.
+#
+# Serves the marketing landing page at the exact root "/" for browsers, the
+# privacy policy (and any other static pages) under /docs/, and reverse-proxies
+# everything else to the Vaultwarden container. Mount this at
+# /etc/caddy/Caddyfile and ./website at /srv/site.
+#
+# Why serving "/" as a static page doesn't break using this URL as a server:
+# the iWarden app derives every request from the base URL as base/api,
+# base/identity, base/notifications, base/icons (see ServerEnvironment.selfHosted)
+# and never requests "/". Only a *browser* hits "/", and that's what should see
+# the landing page. (Trade-off: Vaultwarden's browser web-vault at "/" is
+# shadowed — use the app for the vault. /admin and /alive still work.)
+vault.example.com {
+	encode gzip
+
+	# Landing page at the exact root, for browsers only.
+	@root path /
+	handle @root {
+		root * /srv/site
+		rewrite * /index.html
+		file_server
+	}
+
+	# Static pages under /docs/  (e.g. /docs/privacy.html).
+	handle_path /docs/* {
+		root * /srv/site
+		file_server
+	}
+
+	# Everything else is Vaultwarden: the API the app talks to, /admin, /alive, …
+	handle {
+		reverse_proxy vaultwarden:80
+	}
+}

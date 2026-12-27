@@ -1,0 +1,50 @@
+# Run every Swift package's test suite on each push and pull request.
+#
+# This complements the Xcode Cloud pipeline (ci_scripts/ci_post_clone.sh,
+# which runs the same suites before app builds) by giving visible, per-PR
+# feedback on GitHub. The weekly crypto-reference-check.yml differential job
+# against upstream C references is separate and remains scheduled.
+#
+# Live Vaultwarden interop tests and snapshot tests self-skip in this
+# environment (no server, no reference images) — they are exercised in
+# Xcode Cloud and local runs. A green run here means the headless unit and
+# integration suites pass, not that live-server interop is verified.
+name: Package tests
+
+on:
+  push:
+    branches: [main, "1.3.*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - WardenCrypto
+          - WardenSecurity
+          - WardenStore
+          - WardenAPI
+          - WardenVault
+          - WardenPasskey
+          - WardenPortability
+          - WardenShared
+          - WardenCLIProtocol
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select latest Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+      - name: Run tests — ${{ matrix.package }}
+        # WardenSecurity runs optimized. An unoptimized 32 MiB Argon2id takes
+        # about 8 s on these runners (0.06 s optimized), so the tests that
+        # queue two PIN attempts ran past their time limits.
+        run: >-
+          swift test --package-path ${{ matrix.package }}
+          ${{ matrix.package == 'WardenSecurity' && '-c release -Xswiftc -enable-testing' || '' }}
+      - name: Build CLI (no test target)
+        if: matrix.package == 'WardenCLIProtocol'
+        run: swift build --package-path WardenCLI

@@ -1,0 +1,31 @@
+.env
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+
+# Local build output (xcodebuild archive/export: .xcarchive, exported .app, zips)
+build/
+
+# Local DMG handoffs (scripts/build_dmg.sh can also target ~/iWarden-builds);
+# kept on disk, never committed — deliver out of band, not through git history.
+dist/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+__pycache__/
+TestFlight/
+
+
+# VM test-run artifacts (reports, crash logs) — kept on disk, not in git
+test-results/
+
+# Rig TLS material (self-signed, generated on demand by rig_host.sh)
+scripts/keycloak/certs/
+
+# App review notes, kept locally
+docs/APP_REVIEW_NOTES.md

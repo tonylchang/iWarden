@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- iWarden does no cross-app/website tracking. -->
+    <key>NSPrivacyTracking</key>
+    <false/>
+    <key>NSPrivacyTrackingDomains</key>
+    <array/>
+    <!-- No data is collected by the developer. Vault data is end-to-end
+         encrypted and synced only to the user's own Bitwarden/Vaultwarden
+         server at the user's direction; the developer neither operates that
+         server nor can read the data. No analytics, tracking, or advertising
+         SDKs are present (see spec/elements/CONSTRAINTS.md). -->
+    <key>NSPrivacyCollectedDataTypes</key>
+    <array/>
+    <!-- Required-reason APIs actually used by iWarden's own code. An audit of
+         the app and all Warden* packages found only UserDefaults; no file-
+         timestamp, system-boot-time, disk-space, or active-keyboard APIs. -->
+    <key>NSPrivacyAccessedAPITypes</key>
+    <array>
+        <dict>
+            <!-- Settings (auto-lock, timeout action, quick-unlock offer state)
+                 and the App Group configuration shared with the extensions. -->
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <string>CA92.1</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>

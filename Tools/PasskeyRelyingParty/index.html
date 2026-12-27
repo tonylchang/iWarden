@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iWarden Generated Credential Test</title>
+<script src="/client.js" defer></script>
+<h1>Generated Credential Test</h1>
+<p>Use the dedicated iWarden Acceptance provider and generated credentials only.</p>
+<form id="login">
+  <p><label>Fixture username <input id="username" autocomplete="username"></label></p>
+  <p><label>Fixture password <input id="password" type="password" autocomplete="current-password"></label></p>
+  <button>Check password fill</button>
+</form>
+<p><button id="register">Create test passkey</button></p>
+<p><button id="assert">Sign in with created passkey</button></p>
+<p><button id="transferred">Sign in with transferred fixture passkey</button></p>
+<p id="status" role="status">Ready. Choose one test above.</p>
+</html>

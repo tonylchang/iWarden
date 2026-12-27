@@ -1,0 +1,38 @@
+name: CredentialExchangePeer
+options:
+  deploymentTarget:
+    macOS: '26.0'
+settings:
+  base:
+    DEVELOPMENT_TEAM: 6S59K4Y6Z7
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: '6.0'
+    GENERATE_INFOPLIST_FILE: NO
+targets:
+  CredentialExchangePeer:
+    type: application
+    platform: macOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: net.1x0.iWarden.CredentialExchangePeer
+        INFOPLIST_FILE: Support/AppInfo.plist
+        CODE_SIGN_ENTITLEMENTS: Support/Peer.entitlements
+    dependencies:
+      - target: PeerProvider
+        embed: true
+  PeerProvider:
+    type: app-extension
+    platform: macOS
+    sources: [Provider, App/GeneratedFixture.swift]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: net.1x0.iWarden.CredentialExchangePeer.Provider
+        INFOPLIST_FILE: Support/ProviderInfo.plist
+        CODE_SIGN_ENTITLEMENTS: Support/Peer.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+schemes:
+  CredentialExchangePeer:
+    build:
+      targets:
+        CredentialExchangePeer: all

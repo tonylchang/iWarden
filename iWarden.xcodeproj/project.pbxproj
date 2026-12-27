@@ -1,0 +1,1445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000012 /* WardenCrypto in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0000000000000000000011 /* WardenCrypto */; };
+		1A0000000000000000000015 /* WardenAPI in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0000000000000000000014 /* WardenAPI */; };
+		1A0000000000000000000018 /* WardenStore in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0000000000000000000017 /* WardenStore */; };
+		1A000000000000000000001B /* WardenSecurity in Frameworks */ = {isa = PBXBuildFile; productRef = 1A000000000000000000001A /* WardenSecurity */; };
+		1A000000000000000000001E /* WardenVault in Frameworks */ = {isa = PBXBuildFile; productRef = 1A000000000000000000001D /* WardenVault */; };
+		1A00000000000000000000F2 /* WardenPortability in Frameworks */ = {isa = PBXBuildFile; productRef = 1A00000000000000000000F1 /* WardenPortability */; };
+		1A00000000000000000000F5 /* WardenShared in Frameworks */ = {isa = PBXBuildFile; productRef = 1A00000000000000000000F4 /* WardenShared */; };
+		1A00000000000000000000F8 /* WardenPasskey in Frameworks */ = {isa = PBXBuildFile; productRef = 1A00000000000000000000F7 /* WardenPasskey */; };
+		1B0000000000000000000001 /* WardenVault in Frameworks */ = {isa = PBXBuildFile; productRef = 1B0000000000000000000002 /* WardenVault */; };
+		1B00000000000000000000F2 /* WardenPasskey in Frameworks */ = {isa = PBXBuildFile; productRef = 1B00000000000000000000F1 /* WardenPasskey */; };
+		1B0000000000000000000003 /* AutoFillExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000004 /* AutoFillExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000011 /* WardenVault in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0000000000000000000010 /* WardenVault */; };
+		1C0000000000000000000013 /* WardenCrypto in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0000000000000000000012 /* WardenCrypto */; };
+		1C0000000000000000000015 /* WardenAPI in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0000000000000000000014 /* WardenAPI */; };
+		1C0000000000000000000017 /* WardenStore in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0000000000000000000016 /* WardenStore */; };
+		1C0000000000000000000019 /* WardenSecurity in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0000000000000000000018 /* WardenSecurity */; };
+		1E0000000000000000000001 /* WardenVault in Frameworks */ = {isa = PBXBuildFile; productRef = 1E0000000000000000000002 /* WardenVault */; };
+		1E0000000000000000000003 /* ShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1E0000000000000000000004 /* ShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1E0000000000000000000011 /* WardenCrypto in Frameworks */ = {isa = PBXBuildFile; productRef = 1E0000000000000000000012 /* WardenCrypto */; };
+		1E0000000000000000000013 /* WardenSecurity in Frameworks */ = {isa = PBXBuildFile; productRef = 1E0000000000000000000014 /* WardenSecurity */; };
+		1F0000000000000000000001 /* WardenShared in Frameworks */ = {isa = PBXBuildFile; productRef = 1F0000000000000000000002 /* WardenShared */; };
+		1F0000000000000000000003 /* WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1F0000000000000000000004 /* WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E100000000000000000000E1 /* iWardenWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = EAB26F7D301191E8001DC23F /* iWardenWatch Watch App.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FA0000000000000000000001 /* WardenCLIProtocol in Frameworks */ = {isa = PBXBuildFile; productRef = FA0000000000000000000002 /* WardenCLIProtocol */; };
+		FA0000000000000000000003 /* WardenCLIProtocol in Frameworks */ = {isa = PBXBuildFile; productRef = FA0000000000000000000004 /* WardenCLIProtocol */; };
+		FA0000000000000000000005 /* WardenPortability in Frameworks */ = {isa = PBXBuildFile; productRef = FA0000000000000000000006 /* WardenPortability */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1B000000000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B000000000000000000000A;
+			remoteInfo = AutoFillExtension;
+		};
+		1C0000000000000000000008 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A0000000000000000000002;
+			remoteInfo = iWarden;
+		};
+		1D0000000000000000000008 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A0000000000000000000002;
+			remoteInfo = iWarden;
+		};
+		1E000000000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1E000000000000000000000A;
+			remoteInfo = ShareExtension;
+		};
+		1F000000000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1F000000000000000000000A;
+			remoteInfo = WidgetExtension;
+		};
+		EA9AF4D73011970E009A01F7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAB26F7C301191E8001DC23F;
+			remoteInfo = "iWardenWatch Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1B0000000000000000000009 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1B0000000000000000000003 /* AutoFillExtension.appex in Embed Foundation Extensions */,
+				1E0000000000000000000003 /* ShareExtension.appex in Embed Foundation Extensions */,
+				1F0000000000000000000003 /* WidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E100000000000000000000E2 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				E100000000000000000000E1 /* iWardenWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000003 /* iWarden.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iWarden.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B0000000000000000000004 /* AutoFillExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AutoFillExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C0000000000000000000001 /* iWardenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iWardenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D0000000000000000000001 /* iWardenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iWardenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E0000000000000000000004 /* ShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F0000000000000000000004 /* WidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EAB26F7D301191E8001DC23F /* iWardenWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iWardenWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1A0000000000000000000030 /* Exceptions for "iWarden" folder in "iWarden" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1A0000000000000000000002 /* iWarden */;
+		};
+		1B0000000000000000000010 /* Exceptions for "AutoFillExtension" folder in "AutoFillExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1B000000000000000000000A /* AutoFillExtension */;
+		};
+		1E0000000000000000000010 /* Exceptions for "ShareExtension" folder in "ShareExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1E000000000000000000000A /* ShareExtension */;
+		};
+		1F0000000000000000000010 /* Exceptions for "WidgetExtension" folder in "WidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1F000000000000000000000A /* WidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1A0000000000000000000004 /* iWarden */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1A0000000000000000000030 /* Exceptions for "iWarden" folder in "iWarden" target */,
+			);
+			path = iWarden;
+			sourceTree = "<group>";
+		};
+		1B0000000000000000000005 /* AutoFillExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1B0000000000000000000010 /* Exceptions for "AutoFillExtension" folder in "AutoFillExtension" target */,
+			);
+			path = AutoFillExtension;
+			sourceTree = "<group>";
+		};
+		1C0000000000000000000002 /* iWardenTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = iWardenTests;
+			sourceTree = "<group>";
+		};
+		1D0000000000000000000002 /* iWardenUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = iWardenUITests;
+			sourceTree = "<group>";
+		};
+		1E0000000000000000000005 /* ShareExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1E0000000000000000000010 /* Exceptions for "ShareExtension" folder in "ShareExtension" target */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		1F0000000000000000000005 /* WidgetExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1F0000000000000000000010 /* Exceptions for "WidgetExtension" folder in "WidgetExtension" target */,
+			);
+			path = WidgetExtension;
+			sourceTree = "<group>";
+		};
+		EAB26F7E301191E8001DC23F /* iWardenWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "iWardenWatch Watch App";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA0000000000000000000001 /* WardenCLIProtocol in Frameworks */,
+				1A0000000000000000000012 /* WardenCrypto in Frameworks */,
+				1A0000000000000000000015 /* WardenAPI in Frameworks */,
+				1A0000000000000000000018 /* WardenStore in Frameworks */,
+				1A000000000000000000001B /* WardenSecurity in Frameworks */,
+				1A000000000000000000001E /* WardenVault in Frameworks */,
+				1A00000000000000000000F2 /* WardenPortability in Frameworks */,
+				1A00000000000000000000F5 /* WardenShared in Frameworks */,
+				1A00000000000000000000F8 /* WardenPasskey in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B0000000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B0000000000000000000001 /* WardenVault in Frameworks */,
+				1B00000000000000000000F2 /* WardenPasskey in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C0000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA0000000000000000000005 /* WardenPortability in Frameworks */,
+				FA0000000000000000000003 /* WardenCLIProtocol in Frameworks */,
+				1C0000000000000000000011 /* WardenVault in Frameworks */,
+				1C0000000000000000000013 /* WardenCrypto in Frameworks */,
+				1C0000000000000000000015 /* WardenAPI in Frameworks */,
+				1C0000000000000000000017 /* WardenStore in Frameworks */,
+				1C0000000000000000000019 /* WardenSecurity in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D0000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E0000000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E0000000000000000000001 /* WardenVault in Frameworks */,
+				1E0000000000000000000011 /* WardenCrypto in Frameworks */,
+				1E0000000000000000000013 /* WardenSecurity in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F0000000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F0000000000000000000001 /* WardenShared in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EAB26F7A301191E8001DC23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000005 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000004 /* iWarden */,
+				1B0000000000000000000005 /* AutoFillExtension */,
+				1E0000000000000000000005 /* ShareExtension */,
+				1F0000000000000000000005 /* WidgetExtension */,
+				1C0000000000000000000002 /* iWardenTests */,
+				1D0000000000000000000002 /* iWardenUITests */,
+				EAB26F7E301191E8001DC23F /* iWardenWatch Watch App */,
+				1A0000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000003 /* iWarden.app */,
+				1B0000000000000000000004 /* AutoFillExtension.appex */,
+				1E0000000000000000000004 /* ShareExtension.appex */,
+				1F0000000000000000000004 /* WidgetExtension.appex */,
+				1C0000000000000000000001 /* iWardenTests.xctest */,
+				1D0000000000000000000001 /* iWardenUITests.xctest */,
+				EAB26F7D301191E8001DC23F /* iWardenWatch Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000002 /* iWarden */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A000000000000000000000D /* Build configuration list for PBXNativeTarget "iWarden" */;
+			buildPhases = (
+				1A0000000000000000000007 /* Sources */,
+				1A0000000000000000000008 /* Frameworks */,
+				1A0000000000000000000009 /* Resources */,
+				1B0000000000000000000009 /* Embed Foundation Extensions */,
+				E100000000000000000000E2 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA9AF4D83011970E009A01F7 /* PBXTargetDependency */,
+				1B000000000000000000000C /* PBXTargetDependency */,
+				1E000000000000000000000C /* PBXTargetDependency */,
+				1F000000000000000000000C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1A0000000000000000000004 /* iWarden */,
+			);
+			name = iWarden;
+			packageProductDependencies = (
+				FA0000000000000000000002 /* WardenCLIProtocol */,
+				1A0000000000000000000011 /* WardenCrypto */,
+				1A0000000000000000000014 /* WardenAPI */,
+				1A0000000000000000000017 /* WardenStore */,
+				1A000000000000000000001A /* WardenSecurity */,
+				1A000000000000000000001D /* WardenVault */,
+				1A00000000000000000000F1 /* WardenPortability */,
+				1A00000000000000000000F4 /* WardenShared */,
+				1A00000000000000000000F7 /* WardenPasskey */,
+			);
+			productName = iWarden;
+			productReference = 1A0000000000000000000003 /* iWarden.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1B000000000000000000000A /* AutoFillExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B000000000000000000000F /* Build configuration list for PBXNativeTarget "AutoFillExtension" */;
+			buildPhases = (
+				1B0000000000000000000007 /* Sources */,
+				1B0000000000000000000006 /* Frameworks */,
+				1B0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1B0000000000000000000005 /* AutoFillExtension */,
+			);
+			name = AutoFillExtension;
+			packageProductDependencies = (
+				1B0000000000000000000002 /* WardenVault */,
+				1B00000000000000000000F1 /* WardenPasskey */,
+			);
+			productName = AutoFillExtension;
+			productReference = 1B0000000000000000000004 /* AutoFillExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		1C0000000000000000000000 /* iWardenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C0000000000000000000006 /* Build configuration list for PBXNativeTarget "iWardenTests" */;
+			buildPhases = (
+				1C0000000000000000000003 /* Sources */,
+				1C0000000000000000000004 /* Frameworks */,
+				1C0000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1C0000000000000000000009 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1C0000000000000000000002 /* iWardenTests */,
+			);
+			name = iWardenTests;
+			packageProductDependencies = (
+				FA0000000000000000000006 /* WardenPortability */,
+				FA0000000000000000000004 /* WardenCLIProtocol */,
+				1C0000000000000000000010 /* WardenVault */,
+				1C0000000000000000000012 /* WardenCrypto */,
+				1C0000000000000000000014 /* WardenAPI */,
+				1C0000000000000000000016 /* WardenStore */,
+				1C0000000000000000000018 /* WardenSecurity */,
+			);
+			productName = iWardenTests;
+			productReference = 1C0000000000000000000001 /* iWardenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1D0000000000000000000000 /* iWardenUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D0000000000000000000006 /* Build configuration list for PBXNativeTarget "iWardenUITests" */;
+			buildPhases = (
+				1D0000000000000000000003 /* Sources */,
+				1D0000000000000000000004 /* Frameworks */,
+				1D0000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1D0000000000000000000009 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1D0000000000000000000002 /* iWardenUITests */,
+			);
+			name = iWardenUITests;
+			packageProductDependencies = (
+			);
+			productName = iWardenUITests;
+			productReference = 1D0000000000000000000001 /* iWardenUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		1E000000000000000000000A /* ShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1E000000000000000000000F /* Build configuration list for PBXNativeTarget "ShareExtension" */;
+			buildPhases = (
+				1E0000000000000000000007 /* Sources */,
+				1E0000000000000000000006 /* Frameworks */,
+				1E0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1E0000000000000000000005 /* ShareExtension */,
+			);
+			name = ShareExtension;
+			packageProductDependencies = (
+				1E0000000000000000000002 /* WardenVault */,
+				1E0000000000000000000012 /* WardenCrypto */,
+				1E0000000000000000000014 /* WardenSecurity */,
+			);
+			productName = ShareExtension;
+			productReference = 1E0000000000000000000004 /* ShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		1F000000000000000000000A /* WidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F000000000000000000000F /* Build configuration list for PBXNativeTarget "WidgetExtension" */;
+			buildPhases = (
+				1F0000000000000000000007 /* Sources */,
+				1F0000000000000000000006 /* Frameworks */,
+				1F0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1F0000000000000000000005 /* WidgetExtension */,
+			);
+			name = WidgetExtension;
+			packageProductDependencies = (
+				1F0000000000000000000002 /* WardenShared */,
+			);
+			productName = WidgetExtension;
+			productReference = 1F0000000000000000000004 /* WidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EAB26F7C301191E8001DC23F /* iWardenWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EAB26F87301191E8001DC23F /* Build configuration list for PBXNativeTarget "iWardenWatch Watch App" */;
+			buildPhases = (
+				EAB26F79301191E8001DC23F /* Sources */,
+				EAB26F7A301191E8001DC23F /* Frameworks */,
+				EAB26F7B301191E8001DC23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EAB26F7E301191E8001DC23F /* iWardenWatch Watch App */,
+			);
+			name = "iWardenWatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "iWardenWatch Watch App";
+			productReference = EAB26F7D301191E8001DC23F /* iWardenWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					1A0000000000000000000002 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					1B000000000000000000000A = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					1E000000000000000000000A = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					1F000000000000000000000A = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					EAB26F7C301191E8001DC23F = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A000000000000000000000A /* Build configuration list for PBXProject "iWarden" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000005;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FA0000000000000000000007 /* XCLocalSwiftPackageReference "WardenCLIProtocol" */,
+				1A0000000000000000000010 /* XCLocalSwiftPackageReference "WardenCrypto" */,
+				1A0000000000000000000013 /* XCLocalSwiftPackageReference "WardenAPI" */,
+				1A0000000000000000000016 /* XCLocalSwiftPackageReference "WardenStore" */,
+				1A0000000000000000000019 /* XCLocalSwiftPackageReference "WardenSecurity" */,
+				1A000000000000000000001C /* XCLocalSwiftPackageReference "WardenVault" */,
+				1A00000000000000000000F0 /* XCLocalSwiftPackageReference "WardenPortability" */,
+				1A00000000000000000000F3 /* XCLocalSwiftPackageReference "WardenShared" */,
+				1A00000000000000000000F6 /* XCLocalSwiftPackageReference "WardenPasskey" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1A0000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000002 /* iWarden */,
+				1B000000000000000000000A /* AutoFillExtension */,
+				1E000000000000000000000A /* ShareExtension */,
+				1F000000000000000000000A /* WidgetExtension */,
+				1C0000000000000000000000 /* iWardenTests */,
+				1D0000000000000000000000 /* iWardenUITests */,
+				EAB26F7C301191E8001DC23F /* iWardenWatch Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C0000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D0000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EAB26F7B301191E8001DC23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C0000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D0000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EAB26F79301191E8001DC23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1B000000000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B000000000000000000000A /* AutoFillExtension */;
+			targetProxy = 1B000000000000000000000B /* PBXContainerItemProxy */;
+		};
+		1C0000000000000000000009 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1A0000000000000000000002 /* iWarden */;
+			targetProxy = 1C0000000000000000000008 /* PBXContainerItemProxy */;
+		};
+		1D0000000000000000000009 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1A0000000000000000000002 /* iWarden */;
+			targetProxy = 1D0000000000000000000008 /* PBXContainerItemProxy */;
+		};
+		1E000000000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1E000000000000000000000A /* ShareExtension */;
+			targetProxy = 1E000000000000000000000B /* PBXContainerItemProxy */;
+		};
+		1F000000000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1F000000000000000000000A /* WidgetExtension */;
+			targetProxy = 1F000000000000000000000B /* PBXContainerItemProxy */;
+		};
+		EA9AF4D83011970E009A01F7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EAB26F7C301191E8001DC23F /* iWardenWatch Watch App */;
+			targetProxy = EA9AF4D73011970E009A01F7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1A000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1A000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-Ocean AppIcon-Indigo AppIcon-Teal AppIcon-Forest AppIcon-Grape AppIcon-Rose AppIcon-Tangerine";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iWarden.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "iWarden-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iWarden/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "iWarden uses Face ID to unlock your vault.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1A000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-Ocean AppIcon-Indigo AppIcon-Teal AppIcon-Forest AppIcon-Grape AppIcon-Rose AppIcon-Tangerine";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iWarden.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "iWarden-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iWarden/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "iWarden uses Face ID to unlock your vault.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1B000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AutoFillExtension/AutoFillExtension.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "AutoFillExtension/AutoFillExtension-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AutoFillExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "iWarden uses Face ID to unlock your vault.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.AutoFill;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1B000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AutoFillExtension/AutoFillExtension.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "AutoFillExtension/AutoFillExtension-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AutoFillExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "iWarden uses Face ID to unlock your vault.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.AutoFill;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1C000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWardenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iWarden.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iWarden";
+			};
+			name = Debug;
+		};
+		1C000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWardenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iWarden.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iWarden";
+			};
+			name = Release;
+		};
+		1D000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWardenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = iWarden;
+			};
+			name = Debug;
+		};
+		1D000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWardenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = iWarden;
+			};
+			name = Release;
+		};
+		1E000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "ShareExtension/ShareExtension-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "iWarden uses Face ID to unlock your vault.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.Share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1E000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "ShareExtension/ShareExtension-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "iWarden uses Face ID to unlock your vault.";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.Share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1F000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/WidgetExtension.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "WidgetExtension/WidgetExtension-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.Widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1F000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/WidgetExtension.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "WidgetExtension/WidgetExtension-macOS.entitlements";
+				"REGISTER_APP_GROUPS[sdk=macosx*]" = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iWarden;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.Widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EAB26F85301191E8001DC23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = iWardenWatch;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = net.1x0.iWarden;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		EAB26F86301191E8001DC23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 6S59K4Y6Z7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = iWardenWatch;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = net.1x0.iWarden;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.5;
+				PRODUCT_BUNDLE_IDENTIFIER = net.1x0.iWarden.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A000000000000000000000A /* Build configuration list for PBXProject "iWarden" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000B /* Debug */,
+				1A000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A000000000000000000000D /* Build configuration list for PBXNativeTarget "iWarden" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000E /* Debug */,
+				1A000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B000000000000000000000F /* Build configuration list for PBXNativeTarget "AutoFillExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B000000000000000000000D /* Debug */,
+				1B000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1C0000000000000000000006 /* Build configuration list for PBXNativeTarget "iWardenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C000000000000000000000A /* Debug */,
+				1C000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1D0000000000000000000006 /* Build configuration list for PBXNativeTarget "iWardenUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D000000000000000000000A /* Debug */,
+				1D000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1E000000000000000000000F /* Build configuration list for PBXNativeTarget "ShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E000000000000000000000D /* Debug */,
+				1E000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1F000000000000000000000F /* Build configuration list for PBXNativeTarget "WidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F000000000000000000000D /* Debug */,
+				1F000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EAB26F87301191E8001DC23F /* Build configuration list for PBXNativeTarget "iWardenWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EAB26F85301191E8001DC23F /* Debug */,
+				EAB26F86301191E8001DC23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1A0000000000000000000010 /* XCLocalSwiftPackageReference "WardenCrypto" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenCrypto;
+		};
+		1A0000000000000000000013 /* XCLocalSwiftPackageReference "WardenAPI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenAPI;
+		};
+		1A0000000000000000000016 /* XCLocalSwiftPackageReference "WardenStore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenStore;
+		};
+		1A0000000000000000000019 /* XCLocalSwiftPackageReference "WardenSecurity" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenSecurity;
+		};
+		1A000000000000000000001C /* XCLocalSwiftPackageReference "WardenVault" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenVault;
+		};
+		1A00000000000000000000F0 /* XCLocalSwiftPackageReference "WardenPortability" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenPortability;
+		};
+		1A00000000000000000000F3 /* XCLocalSwiftPackageReference "WardenShared" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenShared;
+		};
+		FA0000000000000000000007 /* XCLocalSwiftPackageReference "WardenCLIProtocol" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenCLIProtocol;
+		};
+		1A00000000000000000000F6 /* XCLocalSwiftPackageReference "WardenPasskey" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = WardenPasskey;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1A0000000000000000000011 /* WardenCrypto */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenCrypto;
+		};
+		1A0000000000000000000014 /* WardenAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenAPI;
+		};
+		1A0000000000000000000017 /* WardenStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenStore;
+		};
+		1A000000000000000000001A /* WardenSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenSecurity;
+		};
+		1A000000000000000000001D /* WardenVault */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenVault;
+		};
+		1A00000000000000000000F1 /* WardenPortability */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenPortability;
+		};
+		1A00000000000000000000F4 /* WardenShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenShared;
+		};
+		1B0000000000000000000002 /* WardenVault */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenVault;
+		};
+		1A00000000000000000000F7 /* WardenPasskey */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenPasskey;
+		};
+		1B00000000000000000000F1 /* WardenPasskey */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenPasskey;
+		};
+		1C0000000000000000000010 /* WardenVault */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenVault;
+		};
+		1C0000000000000000000012 /* WardenCrypto */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenCrypto;
+		};
+		1C0000000000000000000014 /* WardenAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenAPI;
+		};
+		1C0000000000000000000016 /* WardenStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenStore;
+		};
+		1C0000000000000000000018 /* WardenSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenSecurity;
+		};
+		1E0000000000000000000002 /* WardenVault */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenVault;
+		};
+		1E0000000000000000000012 /* WardenCrypto */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenCrypto;
+		};
+		1E0000000000000000000014 /* WardenSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenSecurity;
+		};
+		1F0000000000000000000002 /* WardenShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenShared;
+		};
+		FA0000000000000000000002 /* WardenCLIProtocol */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenCLIProtocol;
+		};
+		FA0000000000000000000004 /* WardenCLIProtocol */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenCLIProtocol;
+		};
+		FA0000000000000000000006 /* WardenPortability */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WardenPortability;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1A0000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iWarden - Privacy Policy</title>
+<meta name="description" content="iWarden's privacy policy: no servers of its own, no tracking, no data collection. Your vault is end-to-end encrypted and syncs only to the server you choose.">
+<script>
+  (function () {
+    var t = localStorage.getItem("iwarden-theme");
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<style>
+  :root {
+    --accent: #8A3FD1; --accent-ink: #6F2FAE;
+    --bg: #f5f3f7; --surface: #ffffff; --surface-2: #efeaf2;
+    --ink: #131018; --muted: #625b6d; --line: #e2dbe8;
+    --shadow: 0 1px 0 #ffffff inset, 0 22px 44px -30px rgba(35,15,55,.5);
+    --tile-from: #B478F0; --tile-to: #8A3FD1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #B478F0; --accent-ink: #CBA0F6;
+      --bg: #0c0a0e; --surface: #16121c; --surface-2: #110e16;
+      --ink: #efeaf2; --muted: #9b8fa8; --line: #292233;
+      --shadow: 0 1px 0 #ffffff0d inset, 0 22px 44px -28px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="light"] {
+    --accent: #8A3FD1; --accent-ink: #6F2FAE;
+    --bg: #f5f3f7; --surface: #ffffff; --surface-2: #efeaf2;
+    --ink: #131018; --muted: #625b6d; --line: #e2dbe8;
+    --shadow: 0 1px 0 #ffffff inset, 0 22px 44px -30px rgba(35,15,55,.5);
+  }
+  :root[data-theme="dark"] {
+    --accent: #B478F0; --accent-ink: #CBA0F6;
+    --bg: #0c0a0e; --surface: #16121c; --surface-2: #110e16;
+    --ink: #efeaf2; --muted: #9b8fa8; --line: #292233;
+    --shadow: 0 1px 0 #ffffff0d inset, 0 22px 44px -28px rgba(0,0,0,.7);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 400 17px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  .wrap { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  .topbar { position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--line); }
+  .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 60px; }
+  .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); }
+  .tile { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center;
+    background: linear-gradient(150deg, var(--tile-from), var(--tile-to));
+    box-shadow: 0 3px 10px -3px rgba(70,30,110,.6); flex: 0 0 auto; }
+  .tile svg { width: 30px; height: 30px; }
+  .wordmark { font-weight: 680; font-size: 18px; letter-spacing: -.01em; }
+  .controls { display: flex; align-items: center; gap: 10px; }
+  .navlink { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 550; }
+  .navlink:hover { color: var(--ink); }
+  @media (max-width: 620px) { .navlink { display: none; } }
+  .seg { display: inline-flex; padding: 2px; gap: 2px; border-radius: 9px; background: var(--surface-2); border: 1px solid var(--line); }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--muted); font: inherit;
+    font-size: 12.5px; font-weight: 600; padding: 4px 9px; border-radius: 7px; cursor: pointer; line-height: 1.1; }
+  .seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+
+  .pagehead { padding: 56px 0 8px; }
+  .eyebrow { font: 600 12px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--accent-ink); margin: 0 0 14px; }
+  h1 { font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.08; letter-spacing: -.025em; font-weight: 720; margin: 0 0 12px; }
+  .updated { color: var(--muted); font-size: 14px; }
+
+  .summary { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 12px; box-shadow: var(--shadow); padding: 18px 20px; margin: 26px 0 8px; color: var(--ink); }
+
+  article { padding: 8px 0 8px; }
+  article h2 { font-size: 1.28rem; letter-spacing: -.015em; font-weight: 660; margin: 40px 0 10px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  article p, article li { color: var(--ink); }
+  article p { margin: 0 0 14px; max-width: 68ch; }
+  article .muted { color: var(--muted); }
+  a { color: var(--accent-ink); text-underline-offset: 2px; }
+  ul { padding-left: 20px; margin: 12px 0; max-width: 68ch; }
+  li { margin: 7px 0; }
+  strong { font-weight: 640; }
+
+  footer { color: var(--muted); font-size: 13.5px; padding: 44px 0 64px; line-height: 1.7; margin-top: 32px;
+    border-top: 1px solid var(--line); }
+  footer .fnav { display: flex; gap: 18px; margin-bottom: 14px; }
+  footer .fnav a { color: var(--ink); text-decoration: none; font-weight: 550; }
+  footer .disc { max-width: 70ch; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/">
+        <span class="tile" aria-hidden="true">
+          <svg viewBox="0 0 1024 1024"><g fill="#fff"><circle cx="512" cy="360" r="150"/><rect x="474" y="486" width="76" height="356" rx="38"/><rect x="560" y="700" width="132" height="66" rx="22"/><rect x="560" y="788" width="86" height="66" rx="22"/></g><circle cx="512" cy="360" r="64" fill="#8A3FD1"/></svg>
+        </span>
+        <span class="wordmark">iWarden</span>
+      </a>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Theme">
+          <button type="button" data-theme-set="system" aria-pressed="true">System</button>
+          <button type="button" data-theme-set="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+        </div>
+        <a class="navlink" href="/">Home</a>
+        <a class="navlink" href="https://github.com/tonylchang/iWarden">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="pagehead">
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated December 26, 2026</p>
+    </div>
+
+    <div class="summary">
+      <strong>The short version:</strong> iWarden runs no servers of its own and collects no personal information.
+      Your vault is end-to-end encrypted, your encryption keys are derived from your master password and never leave
+      your device, and iWarden syncs only with the server you choose. There are no analytics, no tracking, and no advertising.
+    </div>
+
+    <article>
+      <h2>Who we are</h2>
+      <p>iWarden is an independently developed password manager for iPhone, iPad, Mac, and Apple Watch.
+        It is a <strong>client</strong> for the Bitwarden protocol: it connects to Bitwarden's cloud (US or EU) or to a
+        self-hosted Bitwarden-compatible server such as Vaultwarden that you operate. iWarden is not affiliated with
+        Bitwarden, Inc.</p>
+
+      <h2>What we don't collect</h2>
+      <p>iWarden contains <strong>no analytics, tracking, advertising, or behavior-monitoring code</strong>. Specifically:</p>
+      <ul>
+        <li>No advertising or marketing SDKs.</li>
+        <li>No usage analytics or telemetry about how you use the app.</li>
+        <li>No device fingerprinting or cross-app tracking.</li>
+        <li>No first-party servers that receive your data. iWarden has no backend to send anything to.</li>
+      </ul>
+
+      <h2>Your vault data</h2>
+      <p>Your logins, notes, cards, identities, and other vault items are stored on your device only in
+        <strong>encrypted form</strong> and are decrypted in memory solely while you view or edit them. They are
+        synchronized only with the server you configure. iWarden itself never receives, stores, or has any ability to
+        read your vault contents.</p>
+
+      <h2>Encryption keys and your master password</h2>
+      <p>Your master password is used on-device to derive your encryption keys using the standard Bitwarden key
+        derivation (PBKDF2 or Argon2id). Your master password is <strong>never stored</strong> and is not transmitted;
+        only the derived authorization hash that the Bitwarden protocol requires is sent to your chosen server to sign
+        in. Encryption keys stay on your device.</p>
+
+      <h2>Unlock: Face ID, Touch ID, and PIN</h2>
+      <p>Biometric and PIN unlock are handled entirely on your device. Face ID and Touch ID are performed by the
+        system (iOS or macOS); iWarden never sees your biometric data. When you enable quick unlock, iWarden stores your
+        vault key <strong>wrapped</strong> (encrypted), protected by the device Secure Enclave and Keychain, and unwraps
+        it at unlock time; it is never kept in plain text.</p>
+
+      <h2>AutoFill</h2>
+      <p>The iWarden AutoFill extension fills credentials from your local, on-device vault directly into apps and
+        websites. Matching and filling happen on your device. Nothing about the sites you visit or the credentials you
+        fill is sent to iWarden.</p>
+
+      <h2>Clipboard</h2>
+      <p>When you copy a password or verification code, iWarden marks the clipboard as local-only where possible and
+        sets it to clear automatically after a short time, to mitigate the exposure of copied secrets.</p>
+
+      <h2>Diagnostics and crash reports</h2>
+      <p>iWarden may use Apple's standard, privacy-preserving crash reporting to help fix bugs. Any diagnostic logs are
+        designed to <strong>exclude</strong> vault contents, passwords, tokens, encryption keys, TOTP secrets, and
+        personal vault metadata. iWarden does not operate its own logging or diagnostics service.</p>
+
+      <h2>Network connections</h2>
+      <p>iWarden connects only to the Bitwarden-compatible server you select in order to sign in and sync your vault. It
+        makes no network requests to iWarden-operated services, because none exist.</p>
+      <p>There is one optional exception. If you run <strong>Check for Breaches</strong> in the Security Report, iWarden
+        checks your passwords against Have I Been Pwned (<code>api.pwnedpasswords.com</code>). It sends only the first
+        five characters of each password's SHA-1 hash, never the password, the full hash, or which login it belongs to;
+        the comparison happens on your device. As with any connection, that service can see your IP address. iWarden asks
+        before the first check, and a check runs only when you start it.</p>
+
+      <h2>Third parties</h2>
+      <p>The server you choose (Bitwarden's cloud or your own Vaultwarden/Bitwarden instance) has its own privacy policy
+        that governs data held on that server. If you use the optional breach check described above, Have I Been Pwned's
+        privacy policy covers that request. iWarden does not share your information with any other third parties.</p>
+
+      <h2>Children</h2>
+      <p>iWarden is a general-purpose utility and is not directed to children, and it does not knowingly collect data
+        from anyone.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, the updated version will be published here with a new "last updated" date. Material
+        changes will be noted in the app's release notes.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy in iWarden can be raised through the project's
+        <a href="https://github.com/tonylchang/iWarden/issues">GitHub issues</a>.</p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <div class="fnav">
+      <a href="/">Home</a>
+      <a href="https://github.com/tonylchang/iWarden">GitHub</a>
+    </div>
+    <p class="disc">iWarden is an independent application. It is not affiliated with, endorsed by, or
+      sponsored by Bitwarden, Inc. “Bitwarden” is a trademark of Bitwarden, Inc. “Vaultwarden” is a separate
+      open-source project, not affiliated with Bitwarden, Inc.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var KEY = "iwarden-theme";
+      var root = document.documentElement;
+      var btns = Array.prototype.slice.call(document.querySelectorAll("[data-theme-set]"));
+      function apply(t) {
+        if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+        else root.removeAttribute("data-theme");
+        btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.themeSet === (t || "system"))); });
+      }
+      apply(localStorage.getItem(KEY) || "system");
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () { var t = b.dataset.themeSet; localStorage.setItem(KEY, t); apply(t); });
+      });
+    })();
+  </script>
+</body>
+</html>
